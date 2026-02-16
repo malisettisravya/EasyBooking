@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment | EasyBooking</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="navbar">
+      <div class="logo">EasyBooking</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="booking.html">Book Appointment</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Booking Section -->
+  <section class="booking-section">
+    <div class="booking-container">
+
+      <!-- Left Side -->
+      <div class="booking-left">
+        <h2>Select Date</h2>
+        <input type="date" id="appointment-date">
+
+        <h2>Select Time</h2>
+        <div class="time-slots">
+          <button class="time-slot">9:00 AM</button>
+          <button class="time-slot">11:00 AM</button>
+          <button class="time-slot">2:00 PM</button>
+          <button class="time-slot">4:00 PM</button>
+        </div>
+      </div>
+
+      <!-- Right Side -->
+      <div class="booking-right">
+        <h2>Your Details</h2>
+
+        <form id="booking-form">
+          <p id="form-error" class="error-message"></p>
+
+          <input type="text" id="name" placeholder="Full Name">
+          <input type="email" id="email" placeholder="Email Address">
+          <input type="tel" id="phone" placeholder="Phone Number">
+
+          <button type="submit">Confirm Booking</button>
+        </form>
+
+        <!-- Summary -->
+        <div id="booking-summary" style="display:none;">
+          <h3>Booking Confirmed!</h3>
+          <p id="summary-date"></p>
+          <p id="summary-time"></p>
+          <p id="summary-name"></p>
+          <p id="summary-email"></p>
+          <p id="summary-phone"></p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
